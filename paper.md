@@ -135,6 +135,7 @@ Thirteen users outside the original developers have opened 22 issues and pull re
 
 The software design and initial implementation were done by humans.
 AI (Claude, Codex) was used for optimizing specific functions and expanding test coverage.
+AI also assisted in editing this paper.
 The authors reviewed, edited, and validated all AI-assisted outputs.
 
 # Acknowledgements
